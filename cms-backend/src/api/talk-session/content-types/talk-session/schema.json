@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "talk_sessions",
+  "info": {
+    "singularName": "talk-session",
+    "pluralName": "talk-sessions",
+    "displayName": "TalkSession"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "type": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "Talk ",
+        "Session"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "year": {
+      "type": "integer"
+    },
+    "resourceLink": {
+      "type": "string"
+    }
+  }
+}
