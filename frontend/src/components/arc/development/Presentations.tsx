@@ -45,7 +45,7 @@ export default function Presentations({
   <img
     src={item.coverImage}
     alt={item.title}
-    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale"
+    className="w-full h-full object-cover transition-all duration-700 grayscale group-hover:grayscale-0 group-hover:scale-110"
   />
 ) : (
   <div className="w-full h-full bg-neutral-200 flex items-center justify-center text-sm text-neutral-500">

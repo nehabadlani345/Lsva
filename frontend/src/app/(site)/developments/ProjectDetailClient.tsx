@@ -94,7 +94,7 @@ export default function ProjectDetailClient({ project }: any) {
             width="100%"
             className={index === 2 ? "md:col-span-2" : ""}
           >
-            <div className="overflow-hidden h-[60vh] w-full">
+            <div className="overflow-hidden h-[90vh] w-full">
               <motion.img
                 whileHover={{ scale: 1.05 }}
                 transition={{ duration: 0.8 }}

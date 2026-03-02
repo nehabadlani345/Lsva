@@ -99,9 +99,10 @@ body {
   width: 100%;
   height: 100vh;
   display: flex;
+    z-index: 30;
   align-items: center;
   justify-content: center;
-  z-index: 10;
+ 
 }
 
 .main-sentence {
@@ -129,7 +130,7 @@ body {
   max-width: 1400px;
   text-align: center;
   position: relative;
-  z-index: 20;
+  z-index: 30;
   font-size: 0;
 }
 
@@ -150,7 +151,7 @@ body {
 /* --- FLOATING IMAGES --- */
 .img-box {
   position: absolute;
-  z-index: 5;
+  z-index: 1;
   box-shadow: 0 15px 45px rgba(0, 0, 0, 0.1);
 }
 .img-box img { width: 100%; display: block; border-radius: 2px; }
@@ -167,7 +168,7 @@ body {
   background: #F5F1E8;
   padding-bottom: 100px;
   position: relative;
-  z-index: 2;
+  z-index: 5;
 }
 .slider-header {
   text-align: center;

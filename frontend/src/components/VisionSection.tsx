@@ -34,7 +34,7 @@ export default function VisionSection() {
     {/* Background */}
     <div ref={bgRef} className="vision-bg">
       <img
-        src="visionHome.JPG"
+        src="visionHome.jpg"
         alt="Vision Background"
       />
     </div>

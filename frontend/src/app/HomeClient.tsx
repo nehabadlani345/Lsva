@@ -12,6 +12,7 @@ interface Props {
 }
 
 export default function HomeClient({ projects, newsletters }: Props) {
+  console.log("PROJECTS:", projects);
   return (
     <main className="pt-14">
       <HeroSection />

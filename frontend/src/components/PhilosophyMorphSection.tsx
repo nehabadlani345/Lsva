@@ -116,9 +116,9 @@ useEffect(() => {
         <div className="img-box i5">
           <img src="15.png" />
         </div>
-        <div className="img-box i1">
-          <img src="https://images.unsplash.com/photo-1505691723518-36a5ac3b2f4a" />
-        </div>
+        {/* <div className="img-box i1">
+          <img src="sketch5.jpeg" />
+        </div> */}
       </div>
 
       <div className="sticky-wrapper">

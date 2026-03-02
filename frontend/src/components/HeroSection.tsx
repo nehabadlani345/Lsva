@@ -49,11 +49,12 @@ export default function HeroSection() {
     <section className="hero-section">
       <div className="hero-images">
         {[
-          "/pumarthHero.jpg",
+          // "/clubHouseHome.jpg",
+          "/hospitalHome.JPEG",
           "/bobHero.jpg",
           "/colonelHero.jpg",
-          "/BHospitalHero.jpg",
-          // "/hero-img5.jpg",
+          "/pumarthHomee.jpeg",
+          "/AtlantaAuraHome.jpg",
         ].map((src, index) => (
           <img
             key={index}
@@ -67,14 +68,14 @@ export default function HeroSection() {
         ))}
       </div>
 
-      <div className="hero-overlay">
+      {/* <div className="hero-overlay">
         <h1 className="hero-title">
           Architecture That Defines Space
         </h1>
         <p className="hero-subtitle">
           Timeless. Minimal. Intentional.
         </p>
-      </div>
+      </div> */}
     </section>
   );
 }
