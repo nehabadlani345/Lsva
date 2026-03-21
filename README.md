@@ -28,15 +28,6 @@ LSVA follows a **hybrid CMS + frontend-controlled architecture**:
 
 ---
 
-## 🧩 Architecture
--Frontend (Next.js)
--↓ API Calls
--Strapi CMS (Content Management)
--↓
--PostgreSQL Database
-
-
----
 
 ## 📦 Features
 
